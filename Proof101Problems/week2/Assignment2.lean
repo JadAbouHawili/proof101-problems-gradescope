@@ -1,3 +1,5 @@
+import AutograderLib
+
 -- PROOF101 Week 2: Dependent Type Theory Programming Assignment
 -- Name: _________________
 -- Date: _________________
@@ -193,6 +195,16 @@ def listFilter {α : Type} (pred : α → Bool) : List α → List α :=
 -- #eval listFilter (fun n => n > 2) [1, 2, 3, 4, 5]     -- Should output: [3, 4, 5]
 -- #eval listFilter isEven [1, 2, 3, 4, 5, 6]            -- Should output: [2, 4, 6]
 
+/-
+extra
+-/
+@[defaultTactics #[rfl, simp]]
+def setDefaultTactics := ()
+
+@[autogradedDef 2, validTactics #[rfl]]
+def reverse {α : Type} : List α → List α
+  | List.nil        => List.nil
+  | List.cons x xs  => List.append (reverse xs) [x]
 
 /- Problem 4.3 (7 points)
 Implement `listFoldl` that reduces a list from the left.

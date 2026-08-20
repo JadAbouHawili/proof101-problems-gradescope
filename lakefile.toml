@@ -8,3 +8,10 @@ name = "Proof101Problems"
 [[lean_exe]]
 name = "proof101-problems"
 root = "Main"
+
+# A Git dependency
+[[require]]
+name = "autograder-main"
+git = "https://github.com/robertylewis/lean4-autograder-main.git"
+#rev = "<rev>"
+#subDir = "<subDir>"
