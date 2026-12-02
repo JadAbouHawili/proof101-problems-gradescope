@@ -12,6 +12,6 @@ root = "Main"
 # A Git dependency
 [[require]]
 name = "autograder-main"
-git = "https://github.com/robertylewis/lean4-autograder-main.git"
-#rev = "<rev>"
+git = "https://github.com/robertylewis/lean4-autograder-main"
+rev = "f3c4a3eb22cb9377c696085c4c09fcb7e6e7e9ba"
 #subDir = "<subDir>"
